@@ -12,7 +12,8 @@ All listings are sourced from this folder (`plugins/magicinterview` in `samihala
 | ChatGPT / OpenAI plugin | portal plugin `plugin_asdk_app_6ad880b2e2ac8191b4be89ecee3a8cd5` | `.codex-plugin/plugin.json`, `scripts/package_openai.py`, `docs/publishing.json` | Package and upload a new version in the OpenAI portal |
 | Official MCP Registry | [io.github.samihalawa/magicinterview](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.samihalawa%2Fmagicinterview/versions/latest) | `server.json` | `mcp-publisher publish` after a version bump |
 | Glama | [glama.ai connector](https://glama.ai/mcp/connectors/io.github.samihalawa/magicinterview) | `server.json`; ownership claim served by `server/glama.js` | Follows the MCP Registry entry |
-| LobeHub | `samihalawa-magicinterview-plugin` | `lhm.plugin.json` | Reads the public mirror |
+| LobeHub | [`samihalawa-magicinterview-plugin`](https://lobehub.com/mcp/samihalawa-magicinterview-plugin) | `lhm.plugin.json` | Reads the public mirror |
+| Notion Integration Gallery | [MagicInterview on Notion](https://www.notion.com/connections/magicinterview) | `server/notion.js`, `apps/mobile/app/(tabs)/workspace/notion.tsx` | Approved Notion public integration listing; updated in Notion Integration dashboard |
 | Smithery | `sami-k2i2/magicinterview` | `mcp.json`, endpoint `/mcp` | Smithery dashboard |
 | Docker MCP Registry | `servers/magicinterview` PR from the `samihalawa/mcp-registry` fork | `mcp/docker-registry/` | Copy into the fork and update the PR |
 
