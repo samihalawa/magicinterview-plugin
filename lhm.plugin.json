@@ -1,8 +1,8 @@
 {
   "identifier": "samihalawa-magicinterview-plugin",
   "name": "MagicInterview",
-  "version": "1.4.5",
-  "author": "Sami Halawa",
+  "version": "1.4.6",
+  "author": "Agents AI Ltd.",
   "authorUrl": "https://github.com/samihalawa",
   "category": "productivity",
   "cloudEndpoint": "https://magicinterview.ai/mcp",
